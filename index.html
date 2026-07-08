@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban — Minhas Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Kanban</h1>
+        <button id="botao-tema" class="botao-tema" title="Alternar tema">🌙</button>
+    </header>
+
+    <form id="form-nova-tarefa" class="form-nova-tarefa">
+        <input
+            type="text"
+            id="campo-texto"
+            placeholder="Digite uma nova tarefa..."
+            autocomplete="off"
+            required
+        >
+        <select id="campo-prioridade">
+            <option value="baixa">Baixa</option>
+            <option value="media" selected>Média</option>
+            <option value="alta">Alta</option>
+        </select>
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <main class="quadro">
+
+        <section class="coluna" data-coluna="afazer">
+            <h2>A Fazer <span class="contador">0</span></h2>
+            <div class="lista"></div>
+        </section>
+
+        <section class="coluna" data-coluna="andamento">
+            <h2>Em Andamento <span class="contador">0</span></h2>
+            <div class="lista"></div>
+        </section>
+
+        <section class="coluna" data-coluna="concluido">
+            <h2>Concluído <span class="contador">0</span></h2>
+            <div class="lista"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
